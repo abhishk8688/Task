@@ -1,0 +1,21 @@
+.sidebar {
+    width: 250px;
+    flex-shrink: 0;
+    height: fit-content;
+
+    position: sticky;
+    top:20px
+}
+
+.toogleActive{
+    font-weight: bold;
+    box-shadow: 0 0 5px;
+}
+
+.feedbackButtonCustom{
+    border: none;
+    transition: background-color 0.2s;
+}
+.feedbackButtonCustom:hover{
+  background-color: greenyellow !important;
+}
